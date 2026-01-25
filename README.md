@@ -43,7 +43,7 @@ performing structured analysis, and communicating insights through visualization
 * Confidence in analytical thinking
 
 ## Student Details
-Name: Haneen M
+Name: Haneen M  
 Program: B.Tech Chemical Engineering  
 Institute: IIT Bombay  
 
