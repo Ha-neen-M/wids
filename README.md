@@ -1,4 +1,4 @@
-##Work Summary
+## Work Summary
 
 I completed the following:
 
@@ -42,7 +42,7 @@ Insight Generation
 
 Interpreted analytical results to understand content and audience trends.
 
-##Tools & Technologies
+## Tools & Technologies
 
 Python
 
@@ -54,7 +54,7 @@ Matplotlib
 
 Jupyter Notebook
 
-##Project Objective
+## Project Objective
 
 To gain hands-on experience in data analytics by working with real datasets,
 performing structured analysis, and communicating insights through visualizations.
