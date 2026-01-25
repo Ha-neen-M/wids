@@ -24,23 +24,23 @@ I completed the following:
 
 ## Tools & Technologies
 
-Python
-Pandas
-NumPy
-Matplotlib
-Jupyter Notebook
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Jupyter Notebook
 
 ## Project Objective
 
-To gain hands-on experience in data analytics by working with real datasets,
+* To gain hands-on experience in data analytics by working with real datasets,
 performing structured analysis, and communicating insights through visualizations.
 
 ## Learning Outcomes
 
-Strong understanding of data preprocessing
-Ability to perform EDA
-Improved data visualization skills
-Confidence in analytical thinking
+* Strong understanding of data preprocessing
+* Ability to perform EDA
+* Improved data visualization skills
+* Confidence in analytical thinking
 
 ## Student Details
 Name: Haneen  
