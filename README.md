@@ -1,30 +1,50 @@
+📝 Work Summary
 
----
+Throughout this project, I completed the following steps:
 
-## Work Summary
+Data Loading – Imported movie-related datasets into Python using Pandas.
 
-### Week 2
-- Loaded movie dataset using Pandas
-- Explored movie titles and genre information
-- Processed structured genre data
-- Counted genres and plotted bar graphs using Matplotlib
+Data Cleaning – Removed missing values, corrected data types, and handled inconsistent entries.
 
-### Week 3
-- Worked with multiple movie-related datasets
-- Handled malformed CSV files
-- Converted data types for merging
-- Merged datasets using movie IDs
+Feature Exploration – Studied columns such as genres, keywords, and counts.
 
----
+Aggregation & Grouping – Grouped movies by genre and keyword frequency.
 
-## Tools Used
-- Python 3  
-- Jupyter Notebook  
-- Pandas  
-- NumPy  
-- Matplotlib  
+Visualization – Created bar charts and plots to show patterns and trends.
 
----
+Insight Generation – Interpreted results to understand audience and content patterns.
+
+🛠️ Tools & Libraries
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Jupyter Notebook
+
+📊 Project Objectives
+
+Explore real-world movie datasets
+
+Perform preprocessing and EDA
+
+Analyze genres and keyword patterns
+
+Visualize insights using charts
+
+🔍 Key Concepts Applied
+
+Data preprocessing
+
+Exploratory Data Analysis (EDA)
+
+Grouping and aggregation
+
+Data visualization
 ## Student Details
 Name: Haneen  
 Program: B.Tech Chemical Engineering  
